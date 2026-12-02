@@ -4,7 +4,7 @@ Gọi một "bạn gác" lên màn hình máy tính: mèo, cáo tuyết, capybar
 Nền trong suốt, luôn nằm trên cùng, không cướp focus của cửa sổ bạn đang làm việc.
 Ứng dụng đi kèm tiện ích Chrome [Lazy Guard](https://lazy-guard-cat.web.app/).
 
-Trang chủ: <https://lazy-guard-cat.web.app/#desktop>
+Trang chủ: <https://lazy-guard-cat.web.app/#desktop> · Hướng dẫn sử dụng: <https://lazy-guard-cat.web.app/huong-dan/>
 
 ## Tải về
 
