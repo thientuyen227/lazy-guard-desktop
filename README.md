@@ -1,0 +1,33 @@
+# Lazy Guard Desktop
+
+Gọi một "bạn gác" lên màn hình máy tính: mèo, cáo tuyết, capybara, chó Samoyed, hoặc ảnh/video của chính bạn.
+Nền trong suốt, luôn nằm trên cùng, không cướp focus của cửa sổ bạn đang làm việc.
+Ứng dụng đi kèm tiện ích Chrome [Lazy Guard](https://lazy-guard-cat.web.app/).
+
+Trang chủ: <https://lazy-guard-cat.web.app/#desktop>
+
+## Tải về
+
+Vào **[Releases mới nhất](https://github.com/thientuyen227/lazy-guard-desktop/releases/latest)**:
+
+| Hệ điều hành | File |
+| --- | --- |
+| Windows 10/11 (x64) | `LazyGuardDesktop-Setup-<phiên bản>-x64.exe` |
+| macOS trên Apple Silicon (M1 trở lên) | `LazyGuardDesktop-<phiên bản>-arm64.dmg` |
+
+### Lần mở đầu tiên
+Ứng dụng chưa được ký bằng chứng chỉ trả phí, nên hệ điều hành cảnh báo lần đầu:
+- **Windows** (SmartScreen): bấm **More info** → **Run anyway**.
+- **macOS**: kéo app vào *Applications* → chuột phải → **Open**. Nếu chỉ thấy "Move to Trash": **System Settings → Privacy & Security → Open Anyway**.
+
+## Cách dùng
+- Mở app là bạn gác xuất hiện ở góc dưới bên phải. **Bấm vào** để đuổi đi, **kéo** để di chuyển.
+- Phím tắt: **Ctrl+Alt+M** (Windows), **⌥⌘M** (macOS).
+- Menu ở khay hệ thống / thanh menu: gọi bạn gác, chọn nhân vật (hoặc **Nhân vật của tôi**: ảnh png/jpg/gif/webp, video webm/mp4/mov), mở khi đăng nhập.
+- Kết nối với tiện ích **Lazy Guard 1.0.5+**: bật "Hiện trên màn hình máy tính" trong popup của tiện ích.
+
+---
+
+**English:** Lazy Guard Desktop puts the Lazy Guard characters (or your own photo or video) on your desktop with a transparent background. Download it from [Releases](https://github.com/thientuyen227/lazy-guard-desktop/releases/latest) (Windows x64, macOS Apple Silicon). The builds are unsigned: on Windows choose "More info → Run anyway", and on macOS right-click the app and choose Open.
+
+© Lazy Guard. Freeware: the app and its character art may not be redistributed or modified. This repository hosts downloads only.
