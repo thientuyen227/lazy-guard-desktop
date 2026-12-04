@@ -21,9 +21,11 @@ Vào **[Releases mới nhất](https://github.com/thientuyen227/lazy-guard-deskt
 - **macOS**: kéo app vào *Applications* → chuột phải → **Open**. Nếu chỉ thấy "Move to Trash": **System Settings → Privacy & Security → Open Anyway**.
 
 ## Cách dùng
-- Mở app là bạn gác xuất hiện ở góc dưới bên phải. **Bấm vào** để đuổi đi, **kéo** để di chuyển.
+- Mở app là bạn gác xuất hiện ở góc dưới bên phải. **Bấm 1 lần** để vuốt ve, **bấm đúp** để đuổi đi, **kéo** để di chuyển.
 - Phím tắt: **Ctrl+Alt+M** (Windows), **⌥⌘M** (macOS).
 - Menu ở khay hệ thống / thanh menu: gọi bạn gác, chọn nhân vật (hoặc **Nhân vật của tôi**: ảnh png/jpg/gif/webp, video webm/mp4/mov), mở khi đăng nhập.
+- **Tính cách**: bạn gác thỉnh thoảng tự đi dạo dọc màn hình và ngủ ban đêm (22h–6h).
+- **Bộ nhân vật**: gom nhiều video của bạn thành một nhân vật, mỗi video cho một tình huống (xuất hiện, đứng chờ, khi bấm vào, ban đêm, đi dạo), kèm **tình huống theo giờ** ("cứ N phút thì diễn video X").
 - **Cài đặt** (mở lại app khi đang chạy, hoặc menu *Cài đặt…*): chọn nhân vật, thêm tối đa 20 ảnh/video của bạn, kích thước 50–200% (hoặc lăn chuột trên bạn gác), âm thanh video, và **Tự gọi**: bạn gác tự ra nhắc bạn nghỉ sau mỗi 15–120 phút.
 - Kết nối với tiện ích **Lazy Guard 1.0.5+**: bật "Hiện trên màn hình máy tính" trong popup của tiện ích.
 
