@@ -24,6 +24,7 @@ Vào **[Releases mới nhất](https://github.com/thientuyen227/lazy-guard-deskt
 - Mở app là bạn gác xuất hiện ở góc dưới bên phải. **Bấm vào** để đuổi đi, **kéo** để di chuyển.
 - Phím tắt: **Ctrl+Alt+M** (Windows), **⌥⌘M** (macOS).
 - Menu ở khay hệ thống / thanh menu: gọi bạn gác, chọn nhân vật (hoặc **Nhân vật của tôi**: ảnh png/jpg/gif/webp, video webm/mp4/mov), mở khi đăng nhập.
+- **Cài đặt** (mở lại app khi đang chạy, hoặc menu *Cài đặt…*): chọn nhân vật, thêm tối đa 20 ảnh/video của bạn, kích thước 50–200% (hoặc lăn chuột trên bạn gác), âm thanh video, và **Tự gọi**: bạn gác tự ra nhắc bạn nghỉ sau mỗi 15–120 phút.
 - Kết nối với tiện ích **Lazy Guard 1.0.5+**: bật "Hiện trên màn hình máy tính" trong popup của tiện ích.
 
 ---
