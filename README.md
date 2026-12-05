@@ -29,6 +29,7 @@ Vào **[Releases mới nhất](https://github.com/thientuyen227/lazy-guard-deskt
 - **Gửi bộ nhân vật cho bạn bè**: *Xuất ra file…* lưu cả bộ thành một file `.lgpack`; người nhận bấm đúp file đó, kéo thả vào cửa sổ Cài đặt, hoặc bấm *📦 Nhập bộ* là có ngay.
 - **Kéo thả**: kéo ảnh, video hoặc file `.lgpack` thả vào cửa sổ Cài đặt là tự thêm.
 - **Cài đặt** (mở lại app khi đang chạy, hoặc menu *Cài đặt…*): 4 tab Nhân vật / Bộ nhân vật / Hoạt động / Tuỳ chọn. Chọn nhân vật, thêm tối đa 20 ảnh/video của bạn, kích thước 50–200% (hoặc lăn chuột trên bạn gác), âm thanh video, **Tự gọi** (bạn gác tự ra nhắc bạn nghỉ sau mỗi 15–120 phút), **Tự ẩn sau** (15 giây – 10 phút) và **Ngôn ngữ** (Tiếng Việt / English).
+- **Tự báo bản mới** (từ 1.0.6): có bản mới thì menu, Cài đặt và một thông báo hiện nút tải về (app chỉ hỏi GitHub số phiên bản; tắt được trong Tuỳ chọn).
 - Kết nối với tiện ích **Lazy Guard 1.0.5+**: bật "Hiện trên màn hình máy tính" trong popup của tiện ích.
 
 ---
