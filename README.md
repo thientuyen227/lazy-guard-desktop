@@ -26,11 +26,12 @@ Vào **[Releases mới nhất](https://github.com/thientuyen227/lazy-guard-deskt
 - Menu ở khay hệ thống / thanh menu: gọi bạn gác, chọn nhân vật (hoặc **Nhân vật của tôi**: ảnh png/jpg/gif/webp, video webm/mp4/mov), mở khi đăng nhập.
 - **Tính cách**: bạn gác thỉnh thoảng tự đi dạo dọc màn hình và ngủ ban đêm (22h–6h).
 - **Bộ nhân vật**: gom nhiều video của bạn thành một nhân vật, mỗi video cho một tình huống (xuất hiện, đứng chờ, khi bấm vào, ban đêm, đi dạo), kèm **tình huống theo giờ** ("cứ N phút thì diễn video X").
-- **Cài đặt** (mở lại app khi đang chạy, hoặc menu *Cài đặt…*): chọn nhân vật, thêm tối đa 20 ảnh/video của bạn, kích thước 50–200% (hoặc lăn chuột trên bạn gác), âm thanh video, và **Tự gọi**: bạn gác tự ra nhắc bạn nghỉ sau mỗi 15–120 phút.
+- **Gửi bộ nhân vật cho bạn bè**: *Xuất ra file…* lưu cả bộ thành một file `.lgpack`; người nhận bấm đúp file đó (hoặc *Nhập từ file…*) là có ngay.
+- **Cài đặt** (mở lại app khi đang chạy, hoặc menu *Cài đặt…*): 4 tab Nhân vật / Bộ nhân vật / Hoạt động / Tuỳ chọn. Chọn nhân vật, thêm tối đa 20 ảnh/video của bạn, kích thước 50–200% (hoặc lăn chuột trên bạn gác), âm thanh video, **Tự gọi** (bạn gác tự ra nhắc bạn nghỉ sau mỗi 15–120 phút), **Tự ẩn sau** (15 giây – 10 phút) và **Ngôn ngữ** (Tiếng Việt / English).
 - Kết nối với tiện ích **Lazy Guard 1.0.5+**: bật "Hiện trên màn hình máy tính" trong popup của tiện ích.
 
 ---
 
-**English:** Lazy Guard Desktop puts the Lazy Guard characters (or your own photo or video) on your desktop with a transparent background. Download it from [Releases](https://github.com/thientuyen227/lazy-guard-desktop/releases/latest) (Windows x64, macOS Apple Silicon). The builds are unsigned: on Windows choose "More info → Run anyway", and on macOS right-click the app and choose Open.
+**English:** Lazy Guard Desktop puts the Lazy Guard characters (or your own photo or video) on your desktop with a transparent background. Download it from [Releases](https://github.com/thientuyen227/lazy-guard-desktop/releases/latest) (Windows x64, macOS Apple Silicon). The app is in English and Vietnamese, and character packs can be shared as `.lgpack` files. The builds are unsigned: on Windows choose "More info → Run anyway", and on macOS right-click the app and choose Open.
 
 © Lazy Guard. Freeware: the app and its character art may not be redistributed or modified. This repository hosts downloads only.
